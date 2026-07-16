@@ -1,0 +1,9 @@
+# never upload these
+venv/
+__pycache__/
+companies.db
+raw_results/
+reports/
+exports/
+_uploaded.csv
+.streamlit/secrets.toml

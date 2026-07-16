@@ -1,0 +1,6 @@
+streamlit
+sqlalchemy
+pandas
+anthropic
+reportlab
+openpyxl
